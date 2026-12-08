@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="pxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="50%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M32 4L56 14v17c0 14.7-10.2 27.6-24 31C18.2 58.6 8 45.7 8 31V14L32 4z"
+    fill="#ffffff"
+    stroke="url(#pxGrad)"
+    stroke-width="4"
+  />
+  <path
+    d="M35 16L22 34h10l-3 14 13-18H32l3-14z"
+    fill="url(#pxGrad)"
+  />
+</svg>
